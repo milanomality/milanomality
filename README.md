@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  🦉 <a href="https://github.com/milanomality/tyto"><strong>Tyto</strong></a>
+  🦉︎ <a href="https://github.com/milanomality/tyto"><strong>Tyto</strong></a>
 </p>
