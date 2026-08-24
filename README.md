@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  🧗︎ <a href="https://milanomality.github.io"><strong>milanomality.github.io</strong></a>
+  🧗︎ <a href="https://milanomality.github.io"><strong>Personal site</strong></a>
 </p>
 
 <p align="center">
